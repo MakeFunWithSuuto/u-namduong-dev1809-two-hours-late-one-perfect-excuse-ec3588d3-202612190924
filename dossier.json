@@ -1,0 +1,12 @@
+{
+  "competition": "u-namduong-dev1809-two-hours-late-one-perfect-excuse-ec3588d3",
+  "title": "Two Hours Late, One Perfect Excuse",
+  "entrypoint": "main.py",
+  "artifact": "/output/entry.txt",
+  "entry": "Sorry I'm two hours late. I sat down to put on one sock at 9. It's 11. In my defense, the sock is on.",
+  "characters": 101,
+  "bytes": 101,
+  "words": 23,
+  "lines": 1,
+  "deterministic": true
+}
